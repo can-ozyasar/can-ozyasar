@@ -1,0 +1,41 @@
+<svg width="900" height="176" viewBox="0 0 900 176" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Muhammed Can Özyaşar">
+  <defs>
+    <linearGradient id="surface-dark-en" x1="0" y1="0" x2="900" y2="176" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#13151a"/>
+      <stop offset="100%" stop-color="#1b1e26"/>
+    </linearGradient>
+    <radialGradient id="glow-blue-dark-en" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(780 88) scale(210)">
+      <stop offset="0%" stop-color="#4285F4" stop-opacity="0.16"/>
+      <stop offset="100%" stop-color="#4285F4" stop-opacity="0"/>
+    </radialGradient>
+    <clipPath id="clip-dark-en">
+      <rect x="0.5" y="0.5" width="899" height="175" rx="16"/>
+    </clipPath>
+  </defs>
+
+  <g clip-path="url(#clip-dark-en)">
+    <rect width="900" height="176" fill="url(#surface-dark-en)"/>
+    <rect width="900" height="176" fill="url(#glow-blue-dark-en)"/>
+
+    <circle cx="790" cy="88" r="118" stroke="#3c4043" stroke-width="1" opacity="0.55"/>
+    <circle cx="790" cy="88" r="78" stroke="#4285F4" stroke-width="1.2" opacity="0.32"/>
+    <circle cx="790" cy="88" r="40" fill="#4285F4" fill-opacity="0.08" stroke="#8ab4f8" stroke-width="1" opacity="0.45"/>
+    <circle cx="742" cy="54" r="4" fill="#4285F4" opacity="0.8"/>
+    <circle cx="844" cy="64" r="3.5" fill="#34A853" opacity="0.8"/>
+    <circle cx="826" cy="134" r="3.5" fill="#FBBC05" opacity="0.8"/>
+    <circle cx="732" cy="124" r="3" fill="#EA4335" opacity="0.8"/>
+
+    <rect x="44" y="34" width="22" height="3.5" rx="1.75" fill="#4285F4"/>
+    <rect x="70" y="34" width="14" height="3.5" rx="1.75" fill="#EA4335"/>
+    <rect x="88" y="34" width="14" height="3.5" rx="1.75" fill="#FBBC05"/>
+    <rect x="106" y="34" width="14" height="3.5" rx="1.75" fill="#34A853"/>
+
+    <text x="44" y="64" fill="#8ab4f8" font-family="-apple-system, BlinkMacSystemFont, 'Google Sans', 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="13" font-weight="500" letter-spacing="0.2">Sakarya University · Computer Engineering</text>
+
+    <text x="44" y="102" fill="#e8eaed" font-family="-apple-system, BlinkMacSystemFont, 'Google Sans', 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="31" font-weight="700" letter-spacing="-0.4">Muhammed Can Özyaşar</text>
+
+    <text x="44" y="134" fill="#9aa0a6" font-family="-apple-system, BlinkMacSystemFont, 'Google Sans', 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="15" font-weight="400">AI / ML  ·  LLM Post-Training  ·  3D Computer Vision  ·  Data Engineering</text>
+  </g>
+
+  <rect x="0.5" y="0.5" width="899" height="175" rx="16" stroke="#2d3139" stroke-width="1"/>
+</svg>

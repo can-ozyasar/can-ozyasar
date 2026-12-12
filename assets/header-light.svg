@@ -1,65 +1,44 @@
-<svg width="900" height="190" viewBox="0 0 900 190" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Muhammed Can Özyaşar — AI/ML &amp; Computer Engineering">
+<svg width="900" height="176" viewBox="0 0 900 176" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Muhammed Can Özyaşar">
   <defs>
-    <linearGradient id="bg-light" x1="0" y1="0" x2="900" y2="190" gradientUnits="userSpaceOnUse">
+    <linearGradient id="surface-light" x1="0" y1="0" x2="900" y2="176" gradientUnits="userSpaceOnUse">
       <stop offset="0%" stop-color="#ffffff"/>
-      <stop offset="100%" stop-color="#f6f8fa"/>
+      <stop offset="100%" stop-color="#f8f9fa"/>
     </linearGradient>
-    <linearGradient id="accent-line-light" x1="0" y1="0" x2="260" y2="0" gradientUnits="userSpaceOnUse">
-      <stop offset="0%" stop-color="#0284c7"/>
-      <stop offset="100%" stop-color="#0d9488" stop-opacity="0"/>
-    </linearGradient>
-    <pattern id="dots-light" x="0" y="0" width="24" height="24" patternUnits="userSpaceOnUse">
-      <circle cx="2" cy="2" r="1" fill="#e2e8f0"/>
-    </pattern>
-    <clipPath id="card-clip-light">
-      <rect x="0.5" y="0.5" width="899" height="189" rx="12"/>
+    <radialGradient id="glow-blue-light" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(780 88) scale(210)">
+      <stop offset="0%" stop-color="#4285F4" stop-opacity="0.10"/>
+      <stop offset="100%" stop-color="#4285F4" stop-opacity="0"/>
+    </radialGradient>
+    <clipPath id="clip-light">
+      <rect x="0.5" y="0.5" width="899" height="175" rx="16"/>
     </clipPath>
   </defs>
 
-  <g clip-path="url(#card-clip-light)">
-    <rect width="900" height="190" fill="url(#bg-light)"/>
-    <rect width="900" height="190" fill="url(#dots-light)" opacity="0.9"/>
+  <g clip-path="url(#clip-light)">
+    <rect width="900" height="176" fill="url(#surface-light)"/>
+    <rect width="900" height="176" fill="url(#glow-blue-light)"/>
 
-    <!-- Subtle right-side geometric mesh / graph motif -->
-    <g opacity="0.22" stroke="#0284c7" stroke-width="1">
-      <line x1="680" y1="36" x2="760" y2="54"/>
-      <line x1="760" y1="54" x2="846" y2="38"/>
-      <line x1="680" y1="36" x2="718" y2="108"/>
-      <line x1="760" y1="54" x2="718" y2="108"/>
-      <line x1="760" y1="54" x2="812" y2="112"/>
-      <line x1="846" y1="38" x2="812" y2="112"/>
-      <line x1="718" y1="108" x2="812" y2="112"/>
-      <line x1="718" y1="108" x2="668" y2="152"/>
-      <line x1="718" y1="108" x2="766" y2="156"/>
-      <line x1="812" y1="112" x2="766" y2="156"/>
-      <line x1="812" y1="112" x2="862" y2="148"/>
-      <line x1="766" y1="156" x2="862" y2="148"/>
-    </g>
-    <g opacity="0.5">
-      <circle cx="680" cy="36" r="2.5" fill="#0284c7"/>
-      <circle cx="760" cy="54" r="3" fill="#0d9488"/>
-      <circle cx="846" cy="38" r="2.5" fill="#0284c7"/>
-      <circle cx="718" cy="108" r="3.5" fill="#0284c7"/>
-      <circle cx="812" cy="112" r="3" fill="#0d9488"/>
-      <circle cx="668" cy="152" r="2.2" fill="#94a3b8"/>
-      <circle cx="766" cy="156" r="2.5" fill="#0284c7"/>
-      <circle cx="862" cy="148" r="2.2" fill="#0d9488"/>
-    </g>
+    <!-- Minimal Material concentric geometry on the right -->
+    <circle cx="790" cy="88" r="118" stroke="#dadce0" stroke-width="1" opacity="0.9"/>
+    <circle cx="790" cy="88" r="78" stroke="#4285F4" stroke-width="1.2" opacity="0.28"/>
+    <circle cx="790" cy="88" r="40" fill="#4285F4" fill-opacity="0.06" stroke="#1a73e8" stroke-width="1" opacity="0.35"/>
+    <circle cx="742" cy="54" r="4" fill="#4285F4" opacity="0.85"/>
+    <circle cx="844" cy="64" r="3.5" fill="#34A853" opacity="0.85"/>
+    <circle cx="826" cy="134" r="3.5" fill="#FBBC05" opacity="0.9"/>
+    <circle cx="732" cy="124" r="3" fill="#EA4335" opacity="0.85"/>
 
-    <!-- Left accent bar -->
-    <rect x="34" y="34" width="3" height="122" rx="1.5" fill="#0284c7"/>
+    <!-- Subtle 4-color Google-style accent strip -->
+    <rect x="44" y="34" width="22" height="3.5" rx="1.75" fill="#4285F4"/>
+    <rect x="70" y="34" width="14" height="3.5" rx="1.75" fill="#EA4335"/>
+    <rect x="88" y="34" width="14" height="3.5" rx="1.75" fill="#FBBC05"/>
+    <rect x="106" y="34" width="14" height="3.5" rx="1.75" fill="#34A853"/>
 
-    <!-- Text block -->
-    <text x="54" y="52" fill="#0284c7" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11.5" font-weight="600" letter-spacing="1.6">SAKARYA ÜNİVERSİTESİ · BİLGİSAYAR MÜHENDİSLİĞİ</text>
+    <!-- Typography -->
+    <text x="44" y="64" fill="#1a73e8" font-family="-apple-system, BlinkMacSystemFont, 'Google Sans', 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="13" font-weight="500" letter-spacing="0.2">Sakarya Üniversitesi · Bilgisayar Mühendisliği</text>
 
-    <text x="54" y="92" fill="#0f172a" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="31" font-weight="700" letter-spacing="-0.4">Muhammed Can Özyaşar</text>
+    <text x="44" y="102" fill="#202124" font-family="-apple-system, BlinkMacSystemFont, 'Google Sans', 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="31" font-weight="700" letter-spacing="-0.4">Muhammed Can Özyaşar</text>
 
-    <text x="54" y="121" fill="#334155" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="15.5" font-weight="400">AI / ML · LLM Post-Training · 3D Computer Vision · Veri Mühendisliği</text>
-
-    <rect x="54" y="135" width="240" height="1" fill="url(#accent-line-light)" opacity="0.65"/>
-
-    <text x="54" y="156" fill="#57606a" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12">TUSAŞ LIFT UP  ·  ex-Morexim  ·  ex-ProSicht  ·  TÜBİTAK 2247-C STAR</text>
+    <text x="44" y="134" fill="#5f6368" font-family="-apple-system, BlinkMacSystemFont, 'Google Sans', 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="15" font-weight="400">AI / ML  ·  LLM Post-Training  ·  3D Computer Vision  ·  Veri Mühendisliği</text>
   </g>
 
-  <rect x="0.5" y="0.5" width="899" height="189" rx="12" stroke="#d0d7de" stroke-width="1"/>
+  <rect x="0.5" y="0.5" width="899" height="175" rx="16" stroke="#dadce0" stroke-width="1"/>
 </svg>
