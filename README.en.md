@@ -61,6 +61,7 @@ Currently working on data engineering and on-premise AI modules as part of the *
 
 ### Medium
 
+- [3,31 FPS'ten 35,67 FPS'e: İlk Gömülü NPU Projemde TI AM67A (T3 Gemstone O1) Üzerinde Öğrendiklerim](https://medium.com/@canozyasar35/3-31-fpsten-35-67-fps-e-i%CC%87lk-g%C3%B6m%C3%BCl%C3%BC-npu-projemde-ti-am67a-t3-gemstone-o1-%C3%BCzerinde-%C3%B6%C4%9Frendiklerim-78d3c0573c01)
 - [Federated Learning Nedir? Veri Gizliliğinde Yeni Çağ](https://medium.com/@canozyasar35/federated-learning-nedir-veri-gizlili%C4%9Finde-yeni-%C3%A7a%C4%9F-86d750b8ad98)
 - [Makineler Sahiden Nasıl Öğreniyor?](https://medium.com/@canozyasar35/makine-sahiden-nas%C4%B1l-%C3%B6%C4%9Freniyor-veo-2-d%C3%B6nem-2-hafta-ders-notlar%C4%B1m-715a438c701b)
 - [Hibernate ORM Nedir? Temel Özellikler](https://medium.com/@canozyasar35/hibernate-orm-object-relational-mapping-nedir-temel-%C3%B6zellikler-f07aba72407c)
