@@ -30,6 +30,7 @@ Sakarya Üniversitesi Bilgisayar Mühendisliği son sınıf öğrencisiyim. Dil 
 | :--- | :--- | :--- |
 | **[ErişSTEM](https://github.com/can-ozyasar/ErisSTEM-accessible-learning)** | Görme engelliler ve YKS öğrencileri için Sokratik tarih koçu; `Qwen3-14B` DoRA eğitimi, `4B` modele bilgi damıtma, `vLLM` sunumu ve yerel Türkçe ses / Braille desteği. | `LLM · RAG · Erişilebilirlik` |
 | **[Burun3D](https://github.com/can-ozyasar/Marmara_Hackathon_3dfacemodel/tree/core-b)** | Marmara 24s YZ Hackathonu **3.'sü**. Telefon fotoğraflarından 1 dakikanın altında 3D kafa rekonstrüksiyonu ve tarayıcıda gerçek zamanlı rinoplasti simülasyonu. | `3D Vision · FLAME · WebGL` |
+| **[GemDenetim](https://github.com/can-ozyasar/challenge-01)** | **T3 Gemstone Challenge Edge AI Finalisti (SAÜ Synapse Kaptanı).** TI AM67A (T3-GEM-O1) üzerinde Python'suz saf-C/Rust `libvx_tidl_rt` ve ARM NEON ile gerçek zamanlı yüzey anomali tespiti (`1,0000` AUROC, `35,67 FPS`, `10,73 MB` RAM, `118 KB` canlı SCADA motoru). | `Edge AI · C/Rust · TIDL` |
 | **Genetik Varyant Sınıflandırma** | TEKNOFEST Sağlıkta YZ **Finalisti (SAÜ Synapse Kaptanı)**. Dört gen panelinde Patojenik / Benign sınıflandırması için Optuna-ayarlı gradyan artırma hattı. | `Tabular ML · Biyoinformatik` |
 | **[Federe Cilt Lezyonu](https://github.com/can-ozyasar/federe_proje)** | **TÜBİTAK 2209-A.** Hasta görüntülerini merkeze taşımadan `ResNet-18` ve `FedAvg` ile çalışan dağıtık cilt lezyonu sınıflandırma sistemi. | `Federated Learning · PyTorch` |
 | **[linkbot](https://github.com/can-ozyasar/linkbot) · [paperr](https://github.com/can-ozyasar/paperr) · [promtTranslate](https://github.com/can-ozyasar/promtTranslate)** | İç mekân videosundan 3D nokta bulutu flythrough, Zettelkasten destekli akademik PDF okuyucu ve Linux için global kısayollu çeviri daemon'ı. | `3D · Next.js · Go` |
@@ -52,8 +53,9 @@ Sakarya Üniversitesi Bilgisayar Mühendisliği son sınıf öğrencisiyim. Dil 
 | :--- | :--- |
 | **ML & LLM** | PyTorch, TensorFlow, PEFT (DoRA / QLoRA), vLLM, scikit-learn, CatBoost, XGBoost, LightGBM, Optuna, Qdrant |
 | **3D & Görü** | Gaussian Splatting, VGGT-1B, Pixel3DMM, FLAME, pycolmap, OpenCV, MediaPipe, Three.js / WebGL |
+| **Edge & Gömülü** | TI TIDL (AM67A / C7x), ONNX Runtime, ARM NEON, V4L2 / Wave5, Gömülü Linux |
 | **Veri & Sistem** | Python, DuckDB, SQLite, Pandas, FastAPI, Docker, CUDA, Linux, Pytest, Vitest |
-| **Diller & Web** | TypeScript, React, Next.js, Electron, Go, C++, C#, Java, SQL |
+| **Diller & Web** | TypeScript, React, Next.js, Electron, C, C++, Rust, Go, C#, Java, SQL |
 
 <br/>
 

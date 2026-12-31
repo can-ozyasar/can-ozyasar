@@ -30,6 +30,7 @@ Currently working on data engineering and on-premise AI modules as part of the *
 | :--- | :--- | :--- |
 | **[ErişSTEM](https://github.com/can-ozyasar/ErisSTEM-accessible-learning)** | Accessible Socratic history tutor for visually impaired and high-school learners; `Qwen3-14B` DoRA fine-tuning, `14B → 4B` distillation, `vLLM` serving, and local Turkish TTS / Braille. | `LLM · RAG · Accessibility` |
 | **[Burun3D](https://github.com/can-ozyasar/Marmara_Hackathon_3dfacemodel/tree/core-b)** | **3rd Place, Marmara 24h AI Hackathon.** Metric 3D head reconstruction from smartphone photos in under a minute and real-time browser rhinoplasty simulation. | `3D Vision · FLAME · WebGL` |
+| **[GemDenetim](https://github.com/can-ozyasar/challenge-01)** | **T3 Gemstone Challenge Edge AI Finalist (SAU Synapse Captain).** Real-time surface anomaly detection on TI AM67A (T3-GEM-O1) with zero-Python C/Rust `libvx_tidl_rt` & ARM NEON (`1.0000` AUROC, `35.67 FPS`, `10.73 MB` RAM, `118 KB` live SCADA engine). | `Edge AI · C/Rust · TIDL` |
 | **Genetic Variant Classification** | **TEKNOFEST Health AI Finalist (SAU Synapse Captain).** Optuna-tuned gradient boosting pipeline for Pathogenic / Benign classification across four gene panels. | `Tabular ML · Bioinformatics` |
 | **[Federated Skin Lesion](https://github.com/can-ozyasar/federe_proje)** | **TÜBİTAK 2209-A.** Distributed skin lesion classification using `ResNet-18` and `FedAvg` without centralizing patient images. | `Federated Learning · PyTorch` |
 | **[linkbot](https://github.com/can-ozyasar/linkbot) · [paperr](https://github.com/can-ozyasar/paperr) · [promtTranslate](https://github.com/can-ozyasar/promtTranslate)** | Indoor video-to-3D point-cloud flythrough pipeline, Zettelkasten academic PDF reader, and Linux global-hotkey translation daemon. | `3D · Next.js · Go` |
@@ -52,8 +53,9 @@ Currently working on data engineering and on-premise AI modules as part of the *
 | :--- | :--- |
 | **ML & LLM** | PyTorch, TensorFlow, PEFT (DoRA / QLoRA), vLLM, scikit-learn, CatBoost, XGBoost, LightGBM, Optuna, Qdrant |
 | **3D & Vision** | Gaussian Splatting, VGGT-1B, Pixel3DMM, FLAME, pycolmap, OpenCV, MediaPipe, Three.js / WebGL |
+| **Edge & Embedded** | TI TIDL (AM67A / C7x), ONNX Runtime, ARM NEON, V4L2 / Wave5, Embedded Linux |
 | **Data & Systems** | Python, DuckDB, SQLite, Pandas, FastAPI, Docker, CUDA, Linux, Pytest, Vitest |
-| **Languages & Web** | TypeScript, React, Next.js, Electron, Go, C++, C#, Java, SQL |
+| **Languages & Web** | TypeScript, React, Next.js, Electron, C, C++, Rust, Go, C#, Java, SQL |
 
 <br/>
 
